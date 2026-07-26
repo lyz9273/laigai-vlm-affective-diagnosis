@@ -6,6 +6,9 @@
 *.onnx
 *.npy
 checkpoints/
+
+# Bootstrap replicate draws (.npz) ARE tracked: they let the reported confidence
+# intervals be reproduced exactly without re-running the resampling.
 .cache/
 
 # Image sets are licensed separately and never committed.
