@@ -1,0 +1,8 @@
+emotion,n_total,n_train_approx (4/5),gets_per_cat_iso (n_total>=38)
+sadness,41,32,True
+disgust,30,24,False
+contentment,15,12,False
+fear,12,9,False
+amusement,10,8,False
+excitement,10,8,False
+awe,7,5,False

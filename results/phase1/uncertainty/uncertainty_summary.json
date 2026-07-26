@@ -1,0 +1,97 @@
+{
+  "n_predictions": 7910,
+  "overall_frac_std_zero": 0.5192161820480404,
+  "mean_pred_std": 0.29125057261868537,
+  "correlation_rows": [
+    {
+      "dataset": "iaps",
+      "dim": "arousal",
+      "n": 1159,
+      "frac_std_zero": 0.4254,
+      "spearman_rho": -0.2005,
+      "spearman_p": 0.0,
+      "pearson_r": -0.2185
+    },
+    {
+      "dataset": "iaps",
+      "dim": "valence",
+      "n": 1159,
+      "frac_std_zero": 0.4245,
+      "spearman_rho": -0.0349,
+      "spearman_p": 0.235359,
+      "pearson_r": -0.0055
+    },
+    {
+      "dataset": "laigai",
+      "dim": "aroused",
+      "n": 480,
+      "frac_std_zero": 0.3104,
+      "spearman_rho": 0.0614,
+      "spearman_p": 0.179036,
+      "pearson_r": 0.0173
+    },
+    {
+      "dataset": "laigai",
+      "dim": "calm",
+      "n": 480,
+      "frac_std_zero": 0.5271,
+      "spearman_rho": 0.0875,
+      "spearman_p": 0.05534,
+      "pearson_r": 0.0583
+    },
+    {
+      "dataset": "laigai",
+      "dim": "approach",
+      "n": 480,
+      "frac_std_zero": 0.5563,
+      "spearman_rho": -0.116,
+      "spearman_p": 0.010973,
+      "pearson_r": -0.0537
+    },
+    {
+      "dataset": "laigai",
+      "dim": "avoid",
+      "n": 480,
+      "frac_std_zero": 0.7458,
+      "spearman_rho": -0.079,
+      "spearman_p": 0.083977,
+      "pearson_r": 0.0299
+    },
+    {
+      "dataset": "laigai",
+      "dim": "negative",
+      "n": 480,
+      "frac_std_zero": 0.8042,
+      "spearman_rho": 0.1887,
+      "spearman_p": 3.2e-05,
+      "pearson_r": 0.169
+    },
+    {
+      "dataset": "laigai",
+      "dim": "positive",
+      "n": 480,
+      "frac_std_zero": 0.8229,
+      "spearman_rho": 0.1253,
+      "spearman_p": 0.005985,
+      "pearson_r": 0.1662
+    },
+    {
+      "dataset": "naps",
+      "dim": "arousal",
+      "n": 1356,
+      "frac_std_zero": 0.4617,
+      "spearman_rho": -0.1058,
+      "spearman_p": 9.5e-05,
+      "pearson_r": -0.1191
+    },
+    {
+      "dataset": "naps",
+      "dim": "valence",
+      "n": 1356,
+      "frac_std_zero": 0.5074,
+      "spearman_rho": 0.0686,
+      "spearman_p": 0.011562,
+      "pearson_r": 0.0617
+    }
+  ]
+}

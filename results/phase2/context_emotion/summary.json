@@ -1,0 +1,13 @@
+{
+  "n_preds": 2880,
+  "n_dominant_emotions": 12,
+  "n_filename_prefixes": 43,
+  "discretization_3class_acc": {
+    "aroused": 0.3875,
+    "calm": 0.5521,
+    "approach": 0.6125,
+    "avoid": 0.7562,
+    "negative": 0.7292,
+    "positive": 0.6521
+  }
+}

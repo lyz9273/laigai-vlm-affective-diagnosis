@@ -1,0 +1,51 @@
+{
+  "full_n": 847,
+  "original_480_n": 480,
+  "phase1_unique_paths": 480,
+  "seed42_480_paths_recovered": 480,
+  "path_mismatch_seed42_vs_phase1": 0,
+  "original_480_source": "seed42_reconstruction",
+  "heldout_367_n": 367,
+  "union_n": 847,
+  "overlap_n": 0,
+  "heldout_missing_per_dim": {
+    "positive_mean": 0,
+    "negative_mean": 0,
+    "calm_mean": 0,
+    "aroused_mean": 0,
+    "approach_mean": 0,
+    "avoid_mean": 0
+  },
+  "category_counts": {
+    "original_480": {
+      "Amusement": 36,
+      "Anger": 45,
+      "Attachment love": 45,
+      "Awe": 30,
+      "Craving": 28,
+      "Disgust": 47,
+      "Excitement": 44,
+      "Fear": 41,
+      "Joy": 41,
+      "Neutral": 47,
+      "Nurturant love": 31,
+      "Sadness": 45
+    },
+    "heldout_367": {
+      "Amusement": 39,
+      "Anger": 30,
+      "Attachment love": 30,
+      "Awe": 20,
+      "Craving": 22,
+      "Disgust": 28,
+      "Excitement": 31,
+      "Fear": 34,
+      "Joy": 34,
+      "Neutral": 30,
+      "Nurturant love": 39,
+      "Sadness": 30
+    }
+  },
+  "original_480_hash": "d708692defc6184e085de2db8bd44c5dc722bd9b1d87718159021cd9abde2c86",
+  "heldout_367_hash": "4a1fc35000e5cd0ddfab6d3ecfc4107c877dea8786a18a69bdd5c1fea664b3aa"
+}

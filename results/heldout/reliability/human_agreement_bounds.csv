@@ -1,0 +1,7 @@
+dim,ceiling_heldout_367,ceiling_original_480,gt_sd_heldout_367,gt_sd_original_480,gt_range_heldout_367,gt_range_original_480
+approach,0.986,0.987,1.344,1.41,4.938,4.87
+aroused,0.883,0.882,0.439,0.444,2.651,2.7
+avoid,0.991,0.992,1.46,1.547,4.933,5.026
+calm,0.989,0.989,1.35,1.364,5.023,4.913
+negative,0.996,0.997,1.78,1.885,5.366,5.524
+positive,0.995,0.996,1.852,1.915,5.471,5.488

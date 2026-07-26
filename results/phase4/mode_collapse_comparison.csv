@@ -1,0 +1,13 @@
+model,dim,low,low_n,mid,mid_n,high,high_n
+InternVL3.5-8B,positive,0.875,160,0.094,160,1.0,160
+InternVL3.5-8B,negative,0.957,163,0.325,157,0.894,160
+InternVL3.5-8B,calm,0.5,160,0.275,160,0.869,160
+InternVL3.5-8B,aroused,0.219,160,0.056,160,0.888,160
+InternVL3.5-8B,motivated to approach,0.756,160,0.094,160,1.0,160
+InternVL3.5-8B,motivated to avoid,0.931,160,0.431,160,0.919,160
+Qwen2-VL-7B,positive,0.844,160,0.481,160,0.956,160
+Qwen2-VL-7B,negative,0.877,163,0.401,157,0.962,160
+Qwen2-VL-7B,calm,0.625,160,0.444,160,0.856,160
+Qwen2-VL-7B,aroused,0.062,160,0.0,160,0.994,160
+Qwen2-VL-7B,motivated to approach,0.781,160,0.494,160,0.75,160
+Qwen2-VL-7B,motivated to avoid,0.931,160,0.396,159,0.95,160

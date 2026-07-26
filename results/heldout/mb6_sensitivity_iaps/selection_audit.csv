@@ -1,0 +1,9 @@
+subset,dim,n,gt_mean,gt_sd,mae,r
+single_emotion,valence,125,4.236,2.164,1.104,0.829
+single_emotion,arousal,125,5.301,1.012,1.77,0.662
+blended,valence,119,5.435,2.075,1.081,0.849
+blended,arousal,119,5.307,1.0,1.55,0.536
+undifferentiated,valence,142,5.141,2.025,1.103,0.862
+undifferentiated,arousal,142,5.12,1.014,1.646,0.613
+unlabeled,valence,773,5.082,1.55,0.995,0.831
+unlabeled,arousal,773,4.599,1.163,1.467,0.736

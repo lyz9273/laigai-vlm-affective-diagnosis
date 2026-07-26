@@ -1,0 +1,5 @@
+ablation,csv,finding
+per_category_constant_offset,p0_constant_offset.csv,WORSE than uncal on 5/6 dims; not equivalent to ctx-iso
+dummy_random_categories,p0_dummy_random_cats.csv,NEGATIVE gain on 5/6 dims; categorical semantics matter
+power_analysis,p0_power_analysis.csv,MDE=+0.042 at 80% power; can rule out >+0.05 within-cat improvement
+heldout_split,p0_heldout_split.csv,"Held-out matches 5-fold CV within ±0.02 on 5/6 dims, +0.02 on aroused"

@@ -1,0 +1,19 @@
+# Model weights and caches are not distributed.
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.npy
+checkpoints/
+.cache/
+
+# Image sets are licensed separately and never committed.
+images/
+data/downloads/
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.log

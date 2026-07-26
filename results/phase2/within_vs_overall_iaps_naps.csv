@@ -1,0 +1,5 @@
+dataset,dim,overall_uncal,overall_ctx,overall_delta,overall_delta_std,within_uncal,within_ctx,within_delta,within_delta_std
+IAPS,valence,0.8386,0.9216,0.0831,0.0004,0.477,0.527,0.05,0.0026
+IAPS,arousal,0.7228,0.884,0.1612,0.0018,0.4767,0.4948,0.0181,0.0077
+NAPS,valence,0.8316,0.9198,0.0881,0.0007,0.5089,0.5306,0.0216,0.0019
+NAPS,arousal,0.5517,0.8757,0.3241,0.001,0.3475,0.3745,0.027,0.0029

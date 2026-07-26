@@ -1,0 +1,95 @@
+# Decomposing category bias and intensity ranking errors in vision–language affective prediction
+
+Code and derived results for the study of how vision–language models (VLMs) rate
+images on continuous affective dimensions, and why a high aggregate correlation can
+coexist with poor ranking of intensity *within* an emotion category.
+
+The repository contains everything needed to reproduce the reported analyses from the
+model predictions, and everything needed to regenerate those predictions given access
+to the image sets.
+
+## What the study measures
+
+Two failure modes are separated:
+
+- **Category-conditional mean bias** — an emotion category shifts predicted ratings
+  as a block. Of 66 category × dimension cells on LAI-GAI, 54 have a bootstrap
+  confidence interval excluding zero after Benjamini–Hochberg correction.
+- **Within-category ranking failure** — once the category is held fixed, the model
+  orders images by intensity far less well than the aggregate correlation suggests.
+
+Post-hoc per-category calibration corrects the first and leaves the second essentially
+unchanged. A linear probe on frozen vision features recovers part of the within-category
+ordering that the model's own ratings do not express.
+
+## Data
+
+The image sets are **not redistributed here** and cannot be:
+
+| Dataset | Access |
+|---|---|
+| LAI-GAI | From its original distributor, under the applicable terms |
+| IAPS | Signed request / licence agreement with the distributor |
+| NAPS | Signed request / licence agreement with the distributor |
+
+`results/` contains the model predictions and derived statistics, which are ours to
+share. Every table in the paper can be regenerated from these without any image access.
+`data/splits/` is not included because the split files carry the human norms.
+
+## Layout
+
+```
+scripts/
+  build_vlm_splits.py          dataset assembly and split construction
+  phase1/                      zero-shot evaluation, calibration, bias analysis
+  phase2/                      within-category analysis, quadrant partitions,
+                               closed-loop calibration, tertile recall
+  phase3/                      prompt interventions (CoT, multi-turn, factorial)
+  phase4/                      second-VLM replication (Qwen2-VL-7B)
+  phase4b_heldout/             held-out validation on 367 post-benchmark images
+  phase5/                      frozen-feature extraction and the ridge probe
+  analysis/                    category-bias table, matched-n replication
+results/
+  phase1/ … phase4/, heldout/  predictions and derived statistics
+```
+
+## Reproducing the reported numbers
+
+Analyses run from the stored predictions and need only CPU:
+
+```bash
+python scripts/analysis/category_bias_table.py       # 66-cell bias matrix, CIs, BH
+python scripts/phase2/within_category_bootstrap.py   # within-category collapse
+python scripts/phase5/ridge_within_category.py       # frozen-feature probe
+```
+
+Regenerating predictions requires the images and one GPU:
+
+```bash
+python scripts/phase1/eval_save_predictions.py \
+    --dataset laigai --model_id OpenGVLab/InternVL3_5-8B \
+    --output_dir results/phase1/laigai_zs \
+    --n_samples 5 --temperature 0.5 --gen_seed 42
+```
+
+Protocol constants are fixed across every model and dataset: five independent
+generations per query at temperature 0.5, seed 42, and the same prompt templates.
+Ratings are elicited on each dataset's native response scale — 1–7 for LAI-GAI, 1–9
+for IAPS and NAPS.
+
+## Requirements
+
+Python 3.10, PyTorch 2.5, transformers 4.52, scikit-learn, scipy, pandas, numpy.
+See `requirements.txt`.
+
+## Citation
+
+Li, Y.-Z., Balakrishnan, V., Mewada, A., Nowicki, F., & Behnke, M. Decomposing
+category bias and intensity ranking errors in vision–language affective prediction.
+Under review.
+
+## Licence
+
+Code is released under the MIT Licence (see `LICENSE`). Derived predictions and
+statistics in `results/` are released under CC BY 4.0. Neither covers the underlying
+image sets, which remain under their distributors' terms.

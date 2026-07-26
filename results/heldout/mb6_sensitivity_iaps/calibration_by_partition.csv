@@ -1,0 +1,17 @@
+dim,cat_col,method,overall_r,within_cat_r,mae,n,subset
+valence,quadrant,raw,0.8294048556673878,0.3167483684100674,1.1043200000000002,125,labeled_ci_clean
+valence,quadrant,global_iso,0.8035812434622639,0.2728092309507503,0.899464015022015,125,labeled_ci_clean
+valence,quadrant,per_cat_iso,0.8065490518250931,0.2715219614997857,0.8924269241129239,125,labeled_ci_clean
+valence,quadrant,cat_mean,0.9347243919537321,,0.6449860896086369,125,labeled_ci_clean
+arousal,quadrant,raw,0.6617162714180412,0.3466007970812224,1.76984,125,labeled_ci_clean
+arousal,quadrant,global_iso,0.6699962191477434,0.2590013571845271,0.5792865463232421,125,labeled_ci_clean
+arousal,quadrant,per_cat_iso,0.7335660907589094,0.26399060751230663,0.5341385773442243,125,labeled_ci_clean
+arousal,quadrant,cat_mean,0.7894328485014358,,0.5041344567141837,125,labeled_ci_clean
+valence,emotion_partition,raw,0.8294048556673881,0.14021973162705606,1.1043200000000002,125,labeled_ci_clean
+valence,emotion_partition,global_iso,0.8075848906827378,0.12746156928147176,0.8857231095832273,125,labeled_ci_clean
+valence,emotion_partition,per_cat_iso,0.8663916371256134,0.14307264955744972,0.7452445385969381,125,labeled_ci_clean
+valence,emotion_partition,cat_mean,0.924282892724894,,0.59447401010101,125,labeled_ci_clean
+arousal,emotion_partition,raw,0.661716271418041,0.4357214878756896,1.76984,125,labeled_ci_clean
+arousal,emotion_partition,global_iso,0.6945278031718894,0.46675830707624405,0.5633038368838551,125,labeled_ci_clean
+arousal,emotion_partition,per_cat_iso,0.6754096038602555,0.4491393571775858,0.5931019557808069,125,labeled_ci_clean
+arousal,emotion_partition,cat_mean,0.5855532144761075,,0.650491914141414,125,labeled_ci_clean

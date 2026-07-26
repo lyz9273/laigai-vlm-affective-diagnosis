@@ -1,0 +1,13 @@
+dataset,dim,method,r_mean,r_std,mae_mean,mae_std
+iaps,valence,uncal,0.8364,0.0544,1.0287,0.0928
+iaps,valence,global_iso,0.8378,0.0536,0.7125,0.0729
+iaps,valence,quadrant_iso,0.9214,0.0114,0.5435,0.0229
+iaps,arousal,uncal,0.7239,0.0175,1.5301,0.0391
+iaps,arousal,global_iso,0.739,0.019,0.629,0.0249
+iaps,arousal,quadrant_iso,0.8841,0.0079,0.4383,0.0166
+naps,valence,uncal,0.8321,0.0167,1.3965,0.0224
+naps,valence,global_iso,0.8426,0.0161,0.673,0.0261
+naps,valence,quadrant_iso,0.9177,0.0043,0.5146,0.0206
+naps,arousal,uncal,0.5541,0.0395,1.396,0.0571
+naps,arousal,global_iso,0.5838,0.0324,0.6728,0.0386
+naps,arousal,quadrant_iso,0.876,0.0106,0.3943,0.0175

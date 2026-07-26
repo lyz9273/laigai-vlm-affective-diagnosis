@@ -1,0 +1,13 @@
+dim,metric,delta_ci90_lo,delta_ci90_hi,eq_at_margin_005,eq_at_margin_010,eq_at_margin_015,primary_margin
+aroused,overall_r,-0.06791470327916688,0.08229341347677364,False,True,True,0.1
+aroused,within_cat_r,-0.11277019227383411,0.21905342831756583,False,False,False,0.1
+calm,overall_r,-0.08924636562361903,0.011210410087520965,False,True,True,0.1
+calm,within_cat_r,-0.2477259666971743,-0.004333861975621757,False,False,False,0.1
+motivated to approach,overall_r,-0.041081370906259886,0.019779865324852215,True,True,True,0.1
+motivated to approach,within_cat_r,-0.15498676140782872,0.14700681121968756,False,False,False,0.1
+motivated to avoid,overall_r,-0.022930937910663682,0.028080667573564953,True,True,True,0.1
+motivated to avoid,within_cat_r,-0.14113085768518924,0.13083833239460727,False,False,True,0.1
+negative,overall_r,-0.019757715658090595,0.030124083015335482,True,True,True,0.1
+negative,within_cat_r,-0.0725056154065951,0.19271009076032952,False,False,False,0.1
+positive,overall_r,-0.011203263076398646,0.03366697149769505,True,True,True,0.1
+positive,within_cat_r,-0.10554326472869473,0.15347225266615985,False,False,False,0.1

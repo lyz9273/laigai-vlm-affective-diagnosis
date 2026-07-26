@@ -1,0 +1,7 @@
+dim,n,err_pearson,pred_spearman,pred_kendall,iv_vs_gt_spearman,qw_vs_gt_spearman
+positive,480,0.517,0.918,0.845,0.884,0.878
+negative,480,0.358,0.917,0.851,0.86,0.87
+calm,480,0.449,0.777,0.647,0.767,0.799
+aroused,480,0.436,0.494,0.408,0.467,0.302
+motivated to approach,480,0.549,0.864,0.759,0.81,0.747
+motivated to avoid,479,0.67,0.908,0.825,0.851,0.843

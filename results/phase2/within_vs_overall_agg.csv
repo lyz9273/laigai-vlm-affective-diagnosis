@@ -1,0 +1,7 @@
+dim,overall_uncal,overall_ctx,overall_delta_mean,overall_delta_std,within_uncal,within_ctx,within_delta_mean,within_delta_std
+aroused,0.469,0.676,0.207,0.007,0.233,0.257,0.025,0.034
+calm,0.773,0.934,0.161,0.003,0.616,0.563,-0.053,0.027
+motivated to approach,0.86,0.928,0.068,0.001,0.366,0.42,0.054,0.015
+motivated to avoid,0.908,0.952,0.044,0.001,0.438,0.415,-0.023,0.042
+negative,0.926,0.974,0.048,0.001,0.555,0.558,0.004,0.023
+positive,0.92,0.97,0.05,0.001,0.513,0.508,-0.004,0.054

@@ -1,0 +1,9 @@
+dataset,dim,n_raters,sigma_gt,sigma_rater_1,rho_mean_of_N,ceiling
+iaps,valence,30,0.791,1.583,0.882,0.939
+iaps,arousal,30,0.633,2.159,0.721,0.849
+iaps,valence,100,0.791,1.583,0.962,0.981
+iaps,arousal,100,0.633,2.159,0.896,0.947
+naps,valence,30,0.636,1.37,0.866,0.931
+naps,arousal,30,0.471,1.552,0.735,0.857
+naps,valence,100,0.636,1.37,0.956,0.978
+naps,arousal,100,0.471,1.552,0.902,0.95

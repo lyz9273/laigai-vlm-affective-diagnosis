@@ -1,0 +1,3 @@
+dataset,dim,n,overall_uncal_r,within_quad_r_mean,within_quad_drop,cat_mean_r_cv,ctx_iso_r_cv,ctx_iso_marginal
+iaps,valence,1159,0.047,0.023,-0.025,0.889,0.899,0.01
+iaps,arousal,1159,0.675,0.402,-0.273,0.839,0.875,0.036

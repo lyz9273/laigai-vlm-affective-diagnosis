@@ -1,0 +1,17 @@
+{
+  "dataset": "laigai",
+  "model": "OpenGVLab/InternVL3_5-8B",
+  "n_images": 480,
+  "n_samples": 50,
+  "temperature": 0.5,
+  "scale": 7,
+  "parse_failures": 0,
+  "aroused_pearson_r": 0.4715750058310026,
+  "aroused_spearman_r": 0.47031998787079815,
+  "aroused_mae": 1.9541280913827288,
+  "aroused_mean_signed_error": 1.8500297889766308,
+  "aroused_pred_mean": 4.178416666666666,
+  "aroused_pred_std": 1.6882210106892102,
+  "aroused_gt_mean": 2.3283868776900363,
+  "aroused_gt_std": 0.4439803029508689
+}

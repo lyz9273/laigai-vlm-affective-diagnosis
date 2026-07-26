@@ -1,0 +1,29 @@
+{
+  "nowicki_reported_r": 0.56,
+  "ours_n5": {
+    "n_images": 480,
+    "pearson_r": 0.4660145334225587,
+    "pearson_p": 2.9990258377653283e-27,
+    "spearman_rho": 0.46654220558539156,
+    "spearman_p": 2.5776935934871477e-27,
+    "pred_mean_mean": 4.142083333333334,
+    "pred_mean_std": 1.7022825868718605,
+    "gt_mean": 2.3283868776900363,
+    "gt_std": 0.4439803029508689
+  },
+  "ours_n50": {
+    "n_images": 480,
+    "pearson_r": 0.4715750058310026,
+    "pearson_p": 6.002816148855628e-28,
+    "spearman_rho": 0.47031998787079815,
+    "spearman_p": 8.65282137937706e-28,
+    "pred_mean_mean": 4.178416666666666,
+    "pred_mean_std": 1.6882210106892102,
+    "gt_mean": 2.3283868776900363,
+    "gt_std": 0.4439803029508689
+  },
+  "delta_n50_minus_n5": 0.005560472408443873,
+  "delta_n50_minus_nowicki": -0.08842499416899746,
+  "bucket": "B_pipeline_differs",
+  "recommended_c5_sentence": "For InternVL-3.5-8B arousal, [8] reports r=.56 using n=50 at T=.5, versus our r=.47 using n=5. Matched-n replication (n=50, T=.5) on the same 480 images yielded r=.47, indicating the divergence with [8] reflects pipeline choices (prompt, decoding, or preprocessing) rather than sampling variance."
+}

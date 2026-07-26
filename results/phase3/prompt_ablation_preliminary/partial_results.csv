@@ -1,0 +1,11 @@
+idx,system_role,definition,output_format,scale_anchor,avg_r,avg_mae,parse_fail
+1,affective_scientist,with_definition,number_only,numeric_only,0.7995,1.3149,0
+2,affective_scientist,with_definition,number_only,with_anchors,0.8162,1.1852,0
+3,affective_scientist,with_definition,json,numeric_only,0.8098,1.2424,0
+4,affective_scientist,with_definition,json,with_anchors,0.8241,1.1101,0
+5,affective_scientist,with_definition,free_text,numeric_only,0.8168,1.2547,919
+6,affective_scientist,with_definition,free_text,with_anchors,0.896,1.0856,1058
+7,affective_scientist,without_definition,number_only,numeric_only,0.8006,1.2392,0
+8,affective_scientist,without_definition,number_only,with_anchors,0.7978,1.1265,0
+9,affective_scientist,without_definition,json,numeric_only,0.8127,1.2045,0
+10,affective_scientist,without_definition,json,with_anchors,0.8047,1.1518,0

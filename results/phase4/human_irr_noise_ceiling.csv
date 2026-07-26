@@ -1,0 +1,5 @@
+dataset,dim,mean_within_quadrant_gt_std,mean_human_per_image_sd,signal_to_noise,noise_ceiling_within_quadrant_r
+iaps,valence,0.791,1.583,0.5,0.447
+iaps,arousal,0.633,2.159,0.293,0.281
+naps,valence,0.636,1.37,0.464,0.421
+naps,arousal,0.471,1.552,0.304,0.29

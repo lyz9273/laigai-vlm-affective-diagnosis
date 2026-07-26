@@ -1,0 +1,7 @@
+dim,n,overall_uncal_r,within_cat_r_mean,within_cat_drop,cat_mean_r_cv,ctx_iso_r_cv,ctx_iso_marginal
+positive,480,0.944,0.615,-0.329,0.961,0.974,0.013
+negative,480,0.919,0.554,-0.365,0.958,0.974,0.015
+calm,480,0.8,0.49,-0.309,0.88,0.922,0.042
+aroused,480,0.298,0.183,-0.115,0.634,0.661,0.027
+motivated to approach,480,0.763,0.238,-0.525,0.922,0.925,0.003
+motivated to avoid,479,0.91,0.471,-0.439,0.938,0.956,0.018

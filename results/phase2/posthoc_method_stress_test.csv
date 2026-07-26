@@ -1,0 +1,19 @@
+dim,method,overall_delta,overall_delta_std,within_delta,within_delta_std
+positive,iso (value),0.05,0.001,-0.004,0.044
+positive,iso (rank),0.034,0.002,-0.049,0.025
+positive,quantile map,0.04,0.002,-0.033,0.034
+negative,iso (value),0.048,0.002,-0.036,0.042
+negative,iso (rank),0.043,0.001,-0.061,0.056
+negative,quantile map,0.041,0.001,-0.001,0.022
+calm,iso (value),0.162,0.001,-0.05,0.014
+calm,iso (rank),0.162,0.001,-0.003,0.015
+calm,quantile map,0.15,0.003,-0.016,0.004
+aroused,iso (value),0.204,0.008,0.03,0.013
+aroused,iso (rank),0.21,0.006,0.058,0.023
+aroused,quantile map,0.094,0.005,-0.028,0.013
+motivated to approach,iso (value),0.068,0.002,0.048,0.012
+motivated to approach,iso (rank),0.069,0.001,-0.007,0.006
+motivated to approach,quantile map,0.048,0.001,-0.01,0.008
+motivated to avoid,iso (value),0.043,0.001,0.022,0.035
+motivated to avoid,iso (rank),0.034,0.003,0.019,0.038
+motivated to avoid,quantile map,0.016,0.002,-0.005,0.045

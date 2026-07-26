@@ -1,0 +1,11 @@
+dataset,dim,n,frac_std_zero,spearman_rho,spearman_p,pearson_r
+iaps,arousal,1159,0.4254,-0.2005,0.0,-0.2185
+iaps,valence,1159,0.4245,-0.0349,0.235359,-0.0055
+laigai,aroused,480,0.3104,0.0614,0.179036,0.0173
+laigai,calm,480,0.5271,0.0875,0.05534,0.0583
+laigai,approach,480,0.5563,-0.116,0.010973,-0.0537
+laigai,avoid,480,0.7458,-0.079,0.083977,0.0299
+laigai,negative,480,0.8042,0.1887,3.2e-05,0.169
+laigai,positive,480,0.8229,0.1253,0.005985,0.1662
+naps,arousal,1356,0.4617,-0.1058,9.5e-05,-0.1191
+naps,valence,1356,0.5074,0.0686,0.011562,0.0617
