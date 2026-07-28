@@ -13,8 +13,8 @@ to the image sets.
 Two failure modes are separated:
 
 - **Category-conditional mean bias** — an emotion category shifts predicted ratings
-  as a block. Of 66 category × dimension cells on LAI-GAI, 54 have a bootstrap
-  confidence interval excluding zero after Benjamini–Hochberg correction.
+  as a block. Of 66 category × dimension cells on LAI-GAI, 54 have a Benjamini–Hochberg
+  adjusted bootstrap *p* < 0.05.
 - **Within-category ranking failure** — once the category is held fixed, the model
   orders images by intensity far less well than the aggregate correlation suggests.
 

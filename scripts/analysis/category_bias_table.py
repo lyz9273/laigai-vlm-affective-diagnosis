@@ -115,11 +115,15 @@ def main() -> None:
     lines = [
         r"\begin{table}[!ht]", r"\centering",
         r"\caption{Category-conditional mean bias on LAI-GAI (InternVL3.5-8B, "
+        # Bolding follows `sig`, which is BH-adjusted p < 0.05. The intervals are
+        # plain percentile intervals and carry no multiplicity correction, so
+        # describing the bolding as a CI criterion would misstate the test and
+        # would not reproduce: 54 cells pass BH, 52 have a CI excluding zero.
         r"zero-shot). Cells give mean signed bias (model $-$ human) for each "
         r"dominant emotion category and affective dimension. Bold marks cells "
-        r"whose 95\% bootstrap confidence interval excludes zero after "
-        r"Benjamini--Hochberg correction across all "
-        f"{len(out)} cells. Full intervals in Supplementary Table A.19.}}",
+        r"with Benjamini--Hochberg-adjusted $p < 0.05$ across all "
+        f"{len(out)} cells. Unadjusted 95\\% bootstrap intervals and adjusted "
+        r"$p$-values are reported in Supplementary Table A.19.}",
         r"\label{tab:category-bias}", r"\begin{tabular}{l r " + "r " * len(DIMS) + r"}",
         r"\toprule",
         "Dominant emotion & $n$ & " + " & ".join(short[d] for d in DIMS) + r" \\",
@@ -140,7 +144,7 @@ def main() -> None:
 
     print("\nmanuscript anchor check:")
     for cat, dim, want in [("excitement", "aroused", "+3.47"),
-                           ("anger", "positive", "+2.09 (manuscript says -2.09)")]:
+                           ("anger", "positive", "+2.09")]:
         r = out[(out.category == cat) & (out.dimension == dim)].iloc[0]
         print(f"  {cat} x {dim}: {r.mean_bias:+.3f} "
               f"[{r.ci_lo:+.2f}, {r.ci_hi:+.2f}]  vs {want}")
