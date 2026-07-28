@@ -33,8 +33,25 @@ The image sets are **not redistributed here** and cannot be:
 | NAPS | Signed request / licence agreement with the distributor |
 
 `results/` contains the model predictions and derived statistics, which are ours to
-share. Every table in the paper can be regenerated from these without any image access.
-`data/splits/` is not included because the split files carry the human norms.
+share. `data/splits/` is not included because the split files carry the human norms.
+
+### Human ratings are not included
+
+The per-image human affective ratings are the normative data of the three image sets,
+not our output, and IAPS and NAPS are licensed on terms that do not permit
+redistribution. Every per-image file here therefore has the `gt` column removed, along
+with `signed_error` and `abs_error`, which would otherwise reconstruct it exactly
+(`gt = pred_mean - signed_error`).
+
+What remains is our own: the model predictions, and aggregate statistics already
+reported in the article — category and dimension means over at least ten images each.
+Individual ratings cannot be recovered from them.
+
+Every reported result measures agreement between predictions and human ratings, so the
+analysis scripts all need the norms and none will run on this repository alone. Obtain
+the norms from the distributor and join them on `image_path`, which holds the image file
+name as its join key; the scripts read the ratings from a `gt` column and work unchanged
+once it is restored.
 
 ## Layout
 
@@ -55,7 +72,8 @@ results/
 
 ## Reproducing the reported numbers
 
-Analyses run from the stored predictions and need only CPU:
+These run on CPU from the stored predictions, once the human ratings have been restored
+as described above:
 
 ```bash
 python scripts/analysis/category_bias_table.py       # 66-cell bias matrix, CIs, BH
@@ -76,6 +94,12 @@ Protocol constants are fixed across every model and dataset: five independent
 generations per query at temperature 0.5, seed 42, and the same prompt templates.
 Ratings are elicited on each dataset's native response scale — 1–7 for LAI-GAI, 1–9
 for IAPS and NAPS.
+
+### Paths
+
+The scripts carry the absolute paths of the working tree they were run in, as a `ROOT`
+constant near the top of each file. Point `ROOT` at your own checkout before running
+them; nothing else depends on the original location.
 
 ## Requirements
 
