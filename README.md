@@ -4,9 +4,9 @@ Code and derived results for the study of how vision–language models (VLMs) ra
 images on continuous affective dimensions, and why a high aggregate correlation can
 coexist with poor ranking of intensity *within* an emotion category.
 
-The repository contains everything needed to reproduce the reported analyses from the
-model predictions, and everything needed to regenerate those predictions given access
-to the image sets.
+The repository holds the analysis code and our model predictions. It does not hold the
+human affective ratings, which belong to the image sets and are licensed; see *Human
+ratings are not included* below for what that means for reproduction.
 
 ## What the study measures
 
