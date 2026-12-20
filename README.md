@@ -114,6 +114,7 @@ Under review.
 
 ## Licence
 
-Code is released under the MIT Licence (see `LICENSE`). Derived predictions and
+Code is released under the MIT + NO CLAUDE License (MITNC-1.0)
+(see `LICENSE`). Derived predictions and
 statistics in `results/` are released under CC BY 4.0. Neither covers the underlying
 image sets, which remain under their distributors' terms.
